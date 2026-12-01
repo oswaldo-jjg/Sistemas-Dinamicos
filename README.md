@@ -25,7 +25,25 @@ Se realizó el modelado eléctrico de la bobina mediante un circuito RL.
 La corriente comienza a aumentar a partir de los 0.1 segundos hasta estabilizarse en 0.1 A.
 
 Se observa una respuesta transitoria de primer orden debido al comportamiento de la inductancia.
+Se observa una respuesta transitoria de primer orden debido al comportamiento de la inductancia.
 
+### Evidencias de simulación
+
+#### Modelo eléctrico en Simscape
+
+![Circuito eléctrico](Evidencias/Circuito_electrico.png)
+
+#### Respuesta de corriente de la bobina
+
+![Respuesta de corriente](Evidencias/Respuesta_corriente.png)
+
+### Avance del proyecto
+
+- [x] Etapa eléctrica.
+- [ ] Etapa mecánica.
+- [ ] Etapa hidráulica.
+- [ ] Integración de los sistemas.
+- [ ] Validación final.
 ### Avance del proyecto
 
 - [x] Etapa eléctrica.
