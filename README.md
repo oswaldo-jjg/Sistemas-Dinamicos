@@ -51,3 +51,20 @@ Se observa una respuesta transitoria de primer orden debido al comportamiento de
 - [ ] Etapa hidráulica.
 - [ ] Integración de los sistemas.
 - [ ] Validación final.
+### Etapa 2: Sistema mecánico
+
+Se modeló el movimiento del carrete de la servoválvula mediante un sistema masa-resorte-amortiguador.
+
+Se realizaron pruebas modificando el coeficiente de amortiguamiento para observar los cambios en el desplazamiento.
+
+#### Sistema subamortiguado (b = 10 N·s/m)
+
+![Subamortiguado](Evidencias/Etapa_2_Carrete_b10_Subamortiguado.png)
+
+Se observa un sobreimpulso antes de alcanzar la posición de equilibrio.
+
+#### Amortiguamiento crítico (b = 20 N·s/m)
+
+![Amortiguamiento critico](Evidencias/Etapa_2_Carrete_b20_Amortiguamiento_critico.png)
+
+El carrete alcanza su posición de equilibrio sin presentar oscilaciones.
