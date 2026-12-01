@@ -35,7 +35,7 @@ Se observa una respuesta transitoria de primer orden debido al comportamiento de
 
 #### Respuesta de corriente de la bobina
 
-![Respuesta de corriente](Evidencias/Respuesta_corriente.png)
+![Respuesta de corriente](Evidencias/Respuesta_Corriente.png)
 
 ### Avance del proyecto
 
