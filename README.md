@@ -87,10 +87,32 @@ Se realizó una simulación para observar el comportamiento del caudal en funci�
 
 ---
 
+### Etapa 4: Integración electrohidráulica
+
+Se integraron los sistemas eléctrico, mecánico e hidráulico en un mismo modelo de Simscape.
+
+La corriente eléctrica se relaciona con la fuerza aplicada al carrete mediante una ganancia. El desplazamiento del carrete controla el área de apertura del orificio y el caudal hidráulico.
+
+#### Modelo integrado en Simscape
+
+![Modelo integrado](Evidencias/Etapa_4_Modelo_Integrado.png)
+
+#### Desplazamiento del carrete
+
+![Posición del carrete](Evidencias/Etapa_4_Posicion_carrete.png)
+
+#### Caudal del sistema integrado
+
+![Caudal integrado](Evidencias/Etapa_4_Caudal_integrado.png)
+
+Se realizó una simulación del sistema integrado para observar su respuesta ante una señal escalón.
+
+---
+
 ### Avance del proyecto
 
 - [x] Etapa eléctrica.
 - [x] Etapa mecánica.
 - [x] Etapa hidráulica.
-- [ ] Integración de los sistemas.
+- [x] Integración de los sistemas.
 - [ ] Validación final.
